@@ -1,0 +1,27 @@
+# Kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.symvers
+*.order
+.tmp_versions/
+modules.order
+Module.symvers
+
+# User-space binaries (пересобираются из исходников)
+reader
+writer
+user_app
+rawexample
+reader_mmap
+
+# Editor and OS files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
